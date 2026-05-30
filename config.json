@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "notifycalculate",
+        "uuid": 14364358,
+        "checksum": "5v81j7"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
